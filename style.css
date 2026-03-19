@@ -1,0 +1,56 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: black;
+}
+
+div{
+    width: 50%;
+    margin-left: 25%;
+    margin-top: 85px;
+    margin-bottom: 50px;
+    color: gold;
+    text-align: center;
+    font-family: "Libre Baskerville", serif;
+}
+
+img{
+    width: 100%;
+    border: 5px solid white;
+}
+
+h1{
+    text-transform: capitalize;
+    font-size: 3rem;
+}
+
+hr{
+    border: 1px solid gold;
+    width: 50%;
+    margin: 20px auto;
+}
+
+.reference{
+    font-style: italic;
+    color: goldenrod;
+    margin-top: 30px;
+    margin-bottom: 50px;
+}
+
+#credit{
+    font-size: 0.8rem;
+    color: goldenrod;
+    margin-top: 30px;
+    margin-bottom: 50px;
+}
+
+#into{
+    font-style: italic;
+    font-size: 0.9rem;
+    color: goldenrod;
+    margin-bottom: 30px;
+}
